@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, -apple-system, sans-serif;
+
+  --color-navy: #14213D;
+  --color-navy-light: #1F2E52;
+  --color-brand: #2563EB;
+  --color-brand-dark: #1D4ED8;
+  --color-cyan: #06B6D4;
+  --color-canvas: #F8FAFC;
+
+  --color-available: #22C55E;
+  --color-reserved: #F59E0B;
+  --color-occupied: #EF4444;
+  --color-maintenance: #94A3B8;
+}
+
+body {
+  background: var(--color-canvas);
+  color: #0F172A;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Native date/number inputs look consistent with the rest of the form controls */
+input[type="datetime-local"]::-webkit-calendar-picker-indicator { cursor: pointer; opacity: 0.6; }

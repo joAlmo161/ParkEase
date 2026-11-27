@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: parkease
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/dashboard/stats
